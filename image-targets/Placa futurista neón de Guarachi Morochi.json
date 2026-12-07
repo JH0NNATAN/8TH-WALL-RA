@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 85,
+    "left": 0,
+    "width": 1024,
+    "height": 1365,
+    "isRotated": false,
+    "originalWidth": 1024,
+    "originalHeight": 1536
+  },
+  "imagePath": "image-targets/Placa futurista neón de Guarachi Morochi_luminance.png",
+  "metadata": null,
+  "name": "Placa futurista neón de Guarachi Morochi",
+  "resources": {
+    "originalImage": "Placa futurista neón de Guarachi Morochi_original.png",
+    "croppedImage": "Placa futurista neón de Guarachi Morochi_cropped.png",
+    "thumbnailImage": "Placa futurista neón de Guarachi Morochi_thumbnail.png",
+    "luminanceImage": "Placa futurista neón de Guarachi Morochi_luminance.png"
+  },
+  "created": 1796602130974,
+  "updated": 1796602130974
+}
